@@ -1,0 +1,6 @@
+{
+  "name": "NarmadaWatch",
+  "description": "Technology-driven pollution monitoring, source identification, citizen participation, and data-driven conservation architecture for the Narmada River Basin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
